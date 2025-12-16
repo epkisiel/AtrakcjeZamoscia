@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AtrakcjeZamoscia.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25">
+
+
+            <Label
+                Text="Spacer po Plantach"
+                FontSize="28"
+                HorizontalTextAlignment="Center"/>
+
+            <Image
+                Source="obraz.png" 
+                HorizontalOptions="Fill"
+                />
+
+
+            <Label
+                Text="Polubień: 0" 
+                x:Name="Polubienia"
+                HorizontalOptions="End"
+                Padding="30,0"/>
+
+            <Label 
+                FontSize="18"
+                Padding="30,0">
+                <Label.Text>
+                    Gsrreqqqqqqrbjkqeb jb j jkwe bvdfav va arv bv rfb  ba ba br bdf brber geeeeeeeegv aervrhgv rtbwtwrtbtbfg awtb wt  df  asrfefre rerrberberberqv qe qe rfqeqevqevb  b rtf wr ftfrb fggfb wrtttf rrrrrrrrw t dfffffffff dffb tttttttttttyy rrrrrrrrr dffffffff.
+                </Label.Text>
+            </Label>
+
+            <HorizontalStackLayout 
+                HorizontalOptions="Center"
+                Spacing="10">
+                <Button
+                    x:Name="LikeButton"
+                    Text="Lubię" 
+                    Clicked="OnLikeButtonClicked"
+                    Padding="30,0"/>
+
+                <Button
+                    x:Name="DislikeButton"
+                    Text="Nie lubię" 
+                    Clicked="OnDislikeButtonClicked" 
+                    Padding="30,0"/>
+            </HorizontalStackLayout>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
